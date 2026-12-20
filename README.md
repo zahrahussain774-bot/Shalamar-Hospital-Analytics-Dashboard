@@ -30,7 +30,6 @@ This project uses synthetic hospital data generated within R for demonstration a
 The objective of this project was to apply data analysis and visualization techniques to develop an interactive dashboard that presents hospital-related information in an organized and accessible format.
 
 ## Author
-Zahra Hussain
 Zahra Hussain  
 BS Statistics with Data Science Student  
 COMSATS University Islamabad
